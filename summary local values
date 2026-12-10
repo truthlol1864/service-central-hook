@@ -1,0 +1,88 @@
+{
+  "version": "0.4",
+  "timestamp": "2026-12-10T15:28:13+08:00",
+  "status": "EXTRACTED_MAPPING_REVIEW_REQUIRED",
+  "form_wait_attempts": 1,
+  "task_number_verified": true,
+  "nodes": 430,
+  "input_controls": 38,
+  "field_status_counts": {
+    "UNMAPPED": 10,
+    "MAPPED": 8
+  },
+  "field_status": {
+    "Requested for": "UNMAPPED",
+    "Reason For Expenditure": "UNMAPPED",
+    "Lockheed Martin Company Code": "UNMAPPED",
+    "Country": "UNMAPPED",
+    "Supplier Name": "UNMAPPED",
+    "Supplier Vendor Code": "UNMAPPED",
+    "Invoice number": "UNMAPPED",
+    "Invoice date": "UNMAPPED",
+    "Currency": "UNMAPPED",
+    "Payment Due Date": "MAPPED",
+    "Payment Method": "MAPPED",
+    "Was a purchase order issued for this order": "MAPPED",
+    "Does the Vendor require a specific Payment Reference Number?": "MAPPED",
+    "Does this payment require split payment?": "MAPPED",
+    "No. of Charge Numbers": "UNMAPPED",
+    "NET": "MAPPED",
+    "VAT": "MAPPED",
+    "Gross Total": "MAPPED"
+  },
+  "required_fields_unresolved": [
+    "Lockheed Martin Company Code",
+    "Supplier Vendor Code",
+    "Invoice number",
+    "Invoice date",
+    "Currency"
+  ],
+  "grid_reports": [
+    {
+      "expected_cells": 39,
+      "observed_cells": 39,
+      "coverage_complete": true,
+      "duplicate_coordinates": 0,
+      "readable_coordinates": 35,
+      "header_candidates": {
+        "1": [
+          "Description"
+        ],
+        "2": [
+          "Unallowable?"
+        ],
+        "3": [
+          "Cost Element/GL Acct number"
+        ],
+        "4": [
+          "WBS Charge Number"
+        ],
+        "5": [
+          "Employee ID"
+        ],
+        "6": [
+          "Capital"
+        ],
+        "7": [
+          "NET Per WBS"
+        ],
+        "8": [
+          "VAT Total Per WBS"
+        ],
+        "9": [
+          "Gross Per WBS"
+        ]
+      },
+      "unique_known_header_count": 9,
+      "duplicate_header_labels": false,
+      "row_count": 3,
+      "column_count": 13
+    }
+  ],
+  "attachment_link_count": 1,
+  "attachment_links_invokable": 1,
+  "child_read_failures": 0,
+  "traversal_limit_reached": false,
+  "local_detail_written": true,
+  "ready_for_sap": false
+}
