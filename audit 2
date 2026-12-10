@@ -1,0 +1,599 @@
+{
+  "version": "0.2.2",
+  "created": "2026-12-10T14:53:52+08:00",
+  "captures": [
+    {
+      "version": "0.2.2",
+      "capture": "dashboard",
+      "timestamp": "2026-12-10T14:53:02+08:00",
+      "status": "CAPTURED",
+      "root_discovery_attempts": [
+        {
+          "nodes_scanned": 89,
+          "max_depth": 10,
+          "control_type_counts": {
+            "Window": 1,
+            "Pane": 26,
+            "Button": 20,
+            "Tab": 2,
+            "ToolBar": 3,
+            "Group": 1,
+            "Separator": 1,
+            "ListItem": 8,
+            "Edit": 2,
+            "TabItem": 24,
+            "Document": 1
+          },
+          "visible_document_roots": 1,
+          "offscreen_document_roots": 0,
+          "unknown_visibility_document_roots": 0,
+          "child_read_failures": 0,
+          "scan_limit_reached": false
+        }
+      ],
+      "document_roots": 1,
+      "address_control_found": true,
+      "portal_origin_verified": true,
+      "elements": 647,
+      "max_depth": 19,
+      "control_type_counts": {
+        "Document": 3,
+        "Group": 110,
+        "Hyperlink": 77,
+        "Text": 51,
+        "Button": 92,
+        "Image": 8,
+        "MenuItem": 4,
+        "Menu": 1,
+        "ComboBox": 2,
+        "Pane": 1,
+        "Tab": 1,
+        "TabItem": 2,
+        "DataGrid": 4,
+        "DataItem": 276,
+        "List": 2,
+        "ListItem": 4,
+        "Edit": 4,
+        "StatusBar": 4,
+        "ToolBar": 1
+      },
+      "known_label_counts": {
+        "Singapore Payment Request": 6,
+        "Reason For Expenditure": 9,
+        "Lockheed Martin Company Code": 9,
+        "Number": 6,
+        "Opened by": 6,
+        "Updated": 6,
+        "Outstanding Tasks (To Review)": 3,
+        "Assignment group": 6,
+        "Description": 4,
+        "Outstanding Tasks (To Complete)": 3
+      },
+      "distinct_task_references": 21,
+      "distinct_attachment_like_names": 0,
+      "controls_with_readable_nonempty_value": 4,
+      "readable_values_by_control_type": {
+        "Edit": 4
+      },
+      "pattern_availability_counts": {
+        "Value": 89,
+        "Text": 57,
+        "Scroll": 22,
+        "Invoke": 167,
+        "Grid": 4,
+        "Table": 4,
+        "GridItem": 248,
+        "SelectionItem": 214
+      },
+      "pattern_availability_by_control_type": {
+        "Document": {
+          "Value": 2,
+          "Text": 2,
+          "Scroll": 2
+        },
+        "Group": {
+          "Invoke": 25,
+          "Scroll": 16
+        },
+        "Hyperlink": {
+          "Value": 77,
+          "Invoke": 77
+        },
+        "Text": {
+          "Text": 50
+        },
+        "Button": {
+          "Invoke": 61,
+          "Scroll": 4
+        },
+        "ComboBox": {
+          "Value": 2,
+          "Text": 1
+        },
+        "DataGrid": {
+          "Grid": 4,
+          "Table": 4,
+          "Value": 4,
+          "Invoke": 4
+        },
+        "DataItem": {
+          "GridItem": 248,
+          "SelectionItem": 214
+        },
+        "Edit": {
+          "Value": 4,
+          "Text": 4
+        }
+      },
+      "task_named_hyperlink_count": 21,
+      "attachment_named_hyperlink_count": 0,
+      "table_grid_dimensions": [
+        {
+          "control_type": "DataGrid",
+          "grid_pattern_available": true,
+          "grid_row_count": 3,
+          "grid_column_count": 9,
+          "observed_unique_cells": 27,
+          "observed_row_indices": [
+            0,
+            1,
+            2
+          ],
+          "observed_column_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "readable_grid_items": 25,
+          "distinct_task_references_in_grid_items": 0
+        },
+        {
+          "control_type": "DataGrid",
+          "grid_pattern_available": true,
+          "grid_row_count": 2,
+          "grid_column_count": 7,
+          "observed_unique_cells": 14,
+          "observed_row_indices": [
+            0,
+            1
+          ],
+          "observed_column_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "readable_grid_items": 13,
+          "distinct_task_references_in_grid_items": 0
+        },
+        {
+          "control_type": "DataGrid",
+          "grid_pattern_available": true,
+          "grid_row_count": 20,
+          "grid_column_count": 9,
+          "observed_unique_cells": 180,
+          "observed_row_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "observed_column_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "readable_grid_items": 161,
+          "distinct_task_references_in_grid_items": 19
+        },
+        {
+          "control_type": "DataGrid",
+          "grid_pattern_available": true,
+          "grid_row_count": 3,
+          "grid_column_count": 9,
+          "observed_unique_cells": 27,
+          "observed_row_indices": [
+            0,
+            1,
+            2
+          ],
+          "observed_column_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "readable_grid_items": 25,
+          "distinct_task_references_in_grid_items": 2
+        }
+      ],
+      "traversal_limit_reached": false,
+      "nonempty_accessibility_sources": {
+        "Name": 527,
+        "Value": 83,
+        "TextRange": 17
+      },
+      "distinct_task_references_by_source": {
+        "Name": 21,
+        "Value": 0,
+        "TextRange": 21
+      },
+      "task_reference_observations_by_control_type": {
+        "DataItem": 63,
+        "Button": 21,
+        "Hyperlink": 21,
+        "Document": 2
+      },
+      "grid_item_pattern_count": 248,
+      "grid_items_with_coordinates": 248,
+      "grid_items_without_grid_ancestor": 0,
+      "grid_items_with_task_reference": 42,
+      "text_ranges_checked": 17,
+      "nonempty_text_ranges": 17,
+      "text_ranges_at_character_limit": 0,
+      "child_read_failures": 0,
+      "unknown_password_state_skipped": 0,
+      "local_detail_written": true,
+      "note": "Counts reflect exposed accessibility elements only; not verified complete records."
+    },
+    {
+      "version": "0.2.2",
+      "capture": "payment_request",
+      "timestamp": "2026-12-10T14:53:26+08:00",
+      "status": "CAPTURED",
+      "root_discovery_attempts": [
+        {
+          "nodes_scanned": 88,
+          "max_depth": 10,
+          "control_type_counts": {
+            "Window": 1,
+            "Pane": 26,
+            "Button": 19,
+            "Tab": 2,
+            "ToolBar": 3,
+            "Group": 1,
+            "Separator": 1,
+            "ListItem": 8,
+            "Edit": 2,
+            "TabItem": 24,
+            "Document": 1
+          },
+          "visible_document_roots": 1,
+          "offscreen_document_roots": 0,
+          "unknown_visibility_document_roots": 0,
+          "child_read_failures": 0,
+          "scan_limit_reached": false
+        }
+      ],
+      "document_roots": 1,
+      "address_control_found": true,
+      "portal_origin_verified": true,
+      "elements": 46,
+      "max_depth": 7,
+      "control_type_counts": {
+        "Document": 3,
+        "Group": 21,
+        "Hyperlink": 2,
+        "Button": 7,
+        "Image": 2,
+        "MenuItem": 4,
+        "Menu": 1,
+        "Text": 3,
+        "ComboBox": 2,
+        "ToolBar": 1
+      },
+      "known_label_counts": {
+        "Singapore Payment Request": 3
+      },
+      "distinct_task_references": 0,
+      "distinct_attachment_like_names": 0,
+      "controls_with_readable_nonempty_value": 0,
+      "readable_values_by_control_type": {},
+      "pattern_availability_counts": {
+        "Value": 6,
+        "Text": 6,
+        "Scroll": 5,
+        "Invoke": 8
+      },
+      "pattern_availability_by_control_type": {
+        "Document": {
+          "Value": 2,
+          "Text": 2,
+          "Scroll": 2
+        },
+        "Group": {
+          "Invoke": 4,
+          "Scroll": 3
+        },
+        "Hyperlink": {
+          "Value": 2,
+          "Invoke": 2
+        },
+        "Button": {
+          "Invoke": 2
+        },
+        "Text": {
+          "Text": 3
+        },
+        "ComboBox": {
+          "Value": 2,
+          "Text": 1
+        }
+      },
+      "task_named_hyperlink_count": 0,
+      "attachment_named_hyperlink_count": 0,
+      "table_grid_dimensions": [],
+      "traversal_limit_reached": false,
+      "nonempty_accessibility_sources": {
+        "Name": 31,
+        "Value": 4,
+        "TextRange": 4
+      },
+      "distinct_task_references_by_source": {
+        "Name": 0,
+        "Value": 0,
+        "TextRange": 0
+      },
+      "task_reference_observations_by_control_type": {},
+      "grid_item_pattern_count": 0,
+      "grid_items_with_coordinates": 0,
+      "grid_items_without_grid_ancestor": 0,
+      "grid_items_with_task_reference": 0,
+      "text_ranges_checked": 4,
+      "nonempty_text_ranges": 4,
+      "text_ranges_at_character_limit": 0,
+      "child_read_failures": 0,
+      "unknown_password_state_skipped": 0,
+      "local_detail_written": true,
+      "note": "Counts reflect exposed accessibility elements only; not verified complete records."
+    },
+    {
+      "version": "0.2.2",
+      "capture": "payment_request",
+      "timestamp": "2026-12-10T14:53:51+08:00",
+      "status": "CAPTURED",
+      "root_discovery_attempts": [
+        {
+          "nodes_scanned": 88,
+          "max_depth": 10,
+          "control_type_counts": {
+            "Window": 1,
+            "Pane": 26,
+            "Button": 19,
+            "Tab": 2,
+            "ToolBar": 3,
+            "Group": 1,
+            "Separator": 1,
+            "ListItem": 8,
+            "Edit": 2,
+            "TabItem": 24,
+            "Document": 1
+          },
+          "visible_document_roots": 1,
+          "offscreen_document_roots": 0,
+          "unknown_visibility_document_roots": 0,
+          "child_read_failures": 0,
+          "scan_limit_reached": false
+        }
+      ],
+      "document_roots": 1,
+      "address_control_found": true,
+      "portal_origin_verified": true,
+      "elements": 414,
+      "max_depth": 13,
+      "control_type_counts": {
+        "Document": 3,
+        "Group": 108,
+        "Hyperlink": 21,
+        "Text": 114,
+        "Button": 76,
+        "Image": 2,
+        "MenuItem": 4,
+        "Menu": 1,
+        "ComboBox": 11,
+        "List": 4,
+        "ListItem": 12,
+        "Edit": 22,
+        "CheckBox": 5,
+        "Table": 1,
+        "DataItem": 28,
+        "StatusBar": 1,
+        "ToolBar": 1
+      },
+      "known_label_counts": {
+        "Number": 2,
+        "Opened by": 2,
+        "Assignment group": 6,
+        "Description": 3,
+        "Requester Information": 4,
+        "Requested for": 5,
+        "Reason For Expenditure": 4,
+        "Lockheed Martin Company Code": 4,
+        "Country": 1,
+        "Supplier Information": 5,
+        "Supplier Name": 6,
+        "Supplier Vendor Code": 5,
+        "Invoice Information": 5,
+        "Invoice number": 4,
+        "Payment Due Date": 3,
+        "Payment Method": 3,
+        "Currency": 1,
+        "Was a purchase order issued for this order": 2,
+        "Does the Vendor require a specific Payment Reference Number?": 2,
+        "Invoice date": 1,
+        "Does this payment require split payment?": 2,
+        "No. of Charge Numbers": 4,
+        "Unallowable?": 1,
+        "Cost Element/GL Acct number": 1,
+        "WBS Charge Number": 1,
+        "Employee ID": 1,
+        "Capital": 1,
+        "NET Per WBS": 1,
+        "VAT Total Per WBS": 1,
+        "Gross Per WBS": 1,
+        "Calculate Total Amount from all charge numbers": 3,
+        "NET": 2,
+        "VAT": 2,
+        "Gross Total": 2,
+        "Add Invoice and Additional Approvals": 3,
+        "Attachments": 3,
+        "Requested Item Comments": 1,
+        "Singapore Payment Request": 2
+      },
+      "distinct_task_references": 1,
+      "distinct_attachment_like_names": 1,
+      "controls_with_readable_nonempty_value": 27,
+      "readable_values_by_control_type": {
+        "Edit": 20,
+        "ComboBox": 7
+      },
+      "pattern_availability_counts": {
+        "Value": 61,
+        "Text": 140,
+        "Scroll": 6,
+        "Invoke": 101,
+        "Toggle": 5,
+        "Grid": 1,
+        "Table": 1,
+        "GridItem": 26
+      },
+      "pattern_availability_by_control_type": {
+        "Document": {
+          "Value": 2,
+          "Text": 2,
+          "Scroll": 2
+        },
+        "Group": {
+          "Invoke": 24,
+          "Scroll": 4
+        },
+        "Hyperlink": {
+          "Value": 21,
+          "Invoke": 21
+        },
+        "Text": {
+          "Text": 108
+        },
+        "Button": {
+          "Invoke": 56
+        },
+        "ComboBox": {
+          "Value": 11,
+          "Text": 8
+        },
+        "Edit": {
+          "Value": 22,
+          "Text": 22
+        },
+        "CheckBox": {
+          "Value": 5,
+          "Toggle": 5
+        },
+        "Table": {
+          "Grid": 1,
+          "Table": 1
+        },
+        "DataItem": {
+          "GridItem": 26
+        }
+      },
+      "task_named_hyperlink_count": 0,
+      "attachment_named_hyperlink_count": 1,
+      "table_grid_dimensions": [
+        {
+          "control_type": "Table",
+          "grid_pattern_available": true,
+          "grid_row_count": 2,
+          "grid_column_count": 13,
+          "observed_unique_cells": 26,
+          "observed_row_indices": [
+            0,
+            1
+          ],
+          "observed_column_indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "readable_grid_items": 24,
+          "distinct_task_references_in_grid_items": 0
+        }
+      ],
+      "traversal_limit_reached": false,
+      "nonempty_accessibility_sources": {
+        "Name": 318,
+        "Value": 41,
+        "TextRange": 26
+      },
+      "distinct_task_references_by_source": {
+        "Name": 1,
+        "Value": 1,
+        "TextRange": 1
+      },
+      "task_reference_observations_by_control_type": {
+        "Document": 4,
+        "Text": 3,
+        "Button": 2,
+        "Edit": 1,
+        "ListItem": 1
+      },
+      "grid_item_pattern_count": 26,
+      "grid_items_with_coordinates": 26,
+      "grid_items_without_grid_ancestor": 0,
+      "grid_items_with_task_reference": 0,
+      "text_ranges_checked": 26,
+      "nonempty_text_ranges": 26,
+      "text_ranges_at_character_limit": 0,
+      "child_read_failures": 0,
+      "unknown_password_state_skipped": 0,
+      "local_detail_written": true,
+      "note": "Counts reflect exposed accessibility elements only; not verified complete records."
+    }
+  ]
+}
