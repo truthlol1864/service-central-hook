@@ -1,0 +1,40 @@
+row,column,accessible_name,value,text,column_header_evidence,node
+0,0,Actions,,,,284
+0,1,Description,,,,285
+0,2,Unallowable?,,,,286
+0,3,Cost Element/GL Acct number,,,,287
+0,4,WBS Charge Number,,,,288
+0,5,Employee ID,,,,289
+0,6,Capital,,,,290
+0,7,NET Per WBS,,,,291
+0,8,VAT Total Per WBS,,,,292
+0,9,Gross Per WBS,,,,293
+0,10,Approver,,,,294
+0,11,Pre-authorised expense within preapproved limit?,,,,295
+0,12,Tax Code (For Finance Use),,,,296
+1,0,Edit Row Remove Row,,,,298
+1,1,Securitas 1226 8fl,,,,301
+1,2,false,,,,302
+1,3,Repairs & Maintenance-Office - 63010330,,,,303
+1,4,W37F009,,,,304
+1,5,,,,,305
+1,6,,,,,306
+1,7,118.89,,,,307
+1,8,27.34,,,,308
+1,9,146.23,,,,309
+1,10,"Podgorska, Svetlana (PL)",,,,310
+1,11,true,,,,311
+1,12,V1,,,,312
+2,0,Edit Row Remove Row,,,,314
+2,1,Securitas 1226 2&7fl,,,,317
+2,2,false,,,,318
+2,3,Repairs & Maintenance-Office - 63010330,,,,319
+2,4,W37C001,,,,320
+2,5,,,,,321
+2,6,,,,,322
+2,7,237.78,,,,323
+2,8,54.68,,,,324
+2,9,292.46,,,,325
+2,10,"Podgorska, Svetlana (PL)",,,,326
+2,11,true,,,,327
+2,12,V1,,,,328
