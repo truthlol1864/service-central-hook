@@ -1,0 +1,121 @@
+{
+  "version": "0.2.1",
+  "created": "2026-12-10T14:46:49+08:00",
+  "captures": [
+    {
+      "version": "0.2.1",
+      "capture": "dashboard",
+      "timestamp": "2026-12-10T14:46:48+08:00",
+      "status": "CAPTURED",
+      "root_discovery_attempts": [
+        {
+          "nodes_scanned": 89,
+          "max_depth": 10,
+          "control_type_counts": {
+            "Window": 1,
+            "Pane": 26,
+            "Button": 20,
+            "Tab": 2,
+            "ToolBar": 3,
+            "Group": 1,
+            "Separator": 1,
+            "ListItem": 8,
+            "Edit": 2,
+            "TabItem": 24,
+            "Document": 1
+          },
+          "visible_document_roots": 1,
+          "offscreen_document_roots": 0,
+          "unknown_visibility_document_roots": 0,
+          "child_read_failures": 0,
+          "scan_limit_reached": false
+        }
+      ],
+      "document_roots": 1,
+      "address_control_found": true,
+      "portal_origin_verified": true,
+      "elements": 214,
+      "max_depth": 19,
+      "control_type_counts": {
+        "Document": 3,
+        "Group": 71,
+        "Hyperlink": 11,
+        "Text": 31,
+        "Button": 36,
+        "Image": 8,
+        "MenuItem": 4,
+        "Menu": 1,
+        "ComboBox": 2,
+        "Pane": 1,
+        "Tab": 1,
+        "TabItem": 2,
+        "DataGrid": 1,
+        "DataItem": 30,
+        "List": 2,
+        "ListItem": 4,
+        "Edit": 1,
+        "StatusBar": 4,
+        "ToolBar": 1
+      },
+      "known_label_counts": {
+        "Singapore Payment Request": 6,
+        "Reason For Expenditure": 3,
+        "Lockheed Martin Company Code": 3,
+        "Number": 2,
+        "Opened by": 2,
+        "Updated": 2,
+        "Outstanding Tasks (To Review)": 3,
+        "Outstanding Tasks (To Complete)": 3
+      },
+      "distinct_task_references": 0,
+      "distinct_attachment_like_names": 0,
+      "controls_with_readable_nonempty_value": 1,
+      "readable_values_by_control_type": {
+        "Edit": 1
+      },
+      "pattern_availability_counts": {
+        "Value": 16,
+        "Text": 4,
+        "Scroll": 3,
+        "Invoke": 38,
+        "GridItem": 27,
+        "SelectionItem": 18
+      },
+      "pattern_availability_by_control_type": {
+        "Document": {
+          "Value": 2,
+          "Text": 2,
+          "Scroll": 2
+        },
+        "Hyperlink": {
+          "Value": 11,
+          "Invoke": 11
+        },
+        "Button": {
+          "Invoke": 27,
+          "Scroll": 1
+        },
+        "ComboBox": {
+          "Value": 2,
+          "Text": 1
+        },
+        "DataItem": {
+          "GridItem": 27,
+          "SelectionItem": 18
+        },
+        "Edit": {
+          "Value": 1,
+          "Text": 1
+        }
+      },
+      "task_named_hyperlink_count": 0,
+      "attachment_named_hyperlink_count": 0,
+      "table_grid_dimensions": [],
+      "traversal_limit_reached": false,
+      "child_read_failures": 0,
+      "unknown_password_state_skipped": 0,
+      "local_detail_written": true,
+      "note": "Counts reflect exposed accessibility elements only; not verified complete records."
+    }
+  ]
+}
