@@ -1,0 +1,5870 @@
+{
+  "version": "0.4",
+  "task_reference": "SCTASK9633345",
+  "fields": {
+    "Requested for": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Reason For Expenditure": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Lockheed Martin Company Code": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Country": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Supplier Name": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Supplier Vendor Code": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Invoice number": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Invoice date": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Currency": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "Payment Due Date": {
+      "status": "MAPPED",
+      "value": "2026-12-22",
+      "candidates": [
+        {
+          "node": 270,
+          "source": "exact_control_name",
+          "value": "2026-12-22",
+          "automation_id": "ni.VEaed7c75997859bd089fab441f053af26"
+        }
+      ]
+    },
+    "Payment Method": {
+      "status": "MAPPED",
+      "value": "Wire Payment",
+      "candidates": [
+        {
+          "node": 273,
+          "source": "exact_control_name",
+          "value": "Wire Payment",
+          "automation_id": "sys_display.ni.VEeed7c75997859bd089fab441f053af3b"
+        }
+      ]
+    },
+    "Was a purchase order issued for this order": {
+      "status": "MAPPED",
+      "value": "false",
+      "candidates": [
+        {
+          "node": 257,
+          "source": "exact_control_name",
+          "value": "false",
+          "automation_id": "ni.ni.VE6ad7c75997859bd089fab441f053af3b"
+        }
+      ]
+    },
+    "Does the Vendor require a specific Payment Reference Number?": {
+      "status": "MAPPED",
+      "value": "false",
+      "candidates": [
+        {
+          "node": 259,
+          "source": "exact_control_name",
+          "value": "false",
+          "automation_id": "ni.ni.VEaed7c75997859bd089fab441f053af2c"
+        }
+      ]
+    },
+    "Does this payment require split payment?": {
+      "status": "MAPPED",
+      "value": "false",
+      "candidates": [
+        {
+          "node": 276,
+          "source": "exact_control_name",
+          "value": "false",
+          "automation_id": "ni.ni.VEaad7c75997859bd089fab441f053af2a"
+        }
+      ]
+    },
+    "No. of Charge Numbers": {
+      "status": "UNMAPPED",
+      "value": null,
+      "candidates": []
+    },
+    "NET": {
+      "status": "MAPPED",
+      "value": "356.67",
+      "candidates": [
+        {
+          "node": 343,
+          "source": "exact_control_name",
+          "value": "356.67",
+          "automation_id": "ni.VEa6d7c75997859bd089fab441f053af2b"
+        }
+      ]
+    },
+    "VAT": {
+      "status": "MAPPED",
+      "value": "82.02",
+      "candidates": [
+        {
+          "node": 345,
+          "source": "exact_control_name",
+          "value": "82.02",
+          "automation_id": "ni.VEa2d7c75997859bd089fab441f053af23"
+        }
+      ]
+    },
+    "Gross Total": {
+      "status": "MAPPED",
+      "value": "438.69",
+      "candidates": [
+        {
+          "node": 347,
+          "source": "exact_control_name",
+          "value": "438.69",
+          "automation_id": "ni.VE2ed7c75997859bd089fab441f053af28"
+        }
+      ]
+    }
+  },
+  "grids": [
+    {
+      "id": 282,
+      "name": "",
+      "shape": [
+        3,
+        13
+      ],
+      "cells": [
+        {
+          "position": [
+            0,
+            0
+          ],
+          "name": "Actions",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 284
+        },
+        {
+          "position": [
+            0,
+            1
+          ],
+          "name": "Description",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 285
+        },
+        {
+          "position": [
+            0,
+            2
+          ],
+          "name": "Unallowable?",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 286
+        },
+        {
+          "position": [
+            0,
+            3
+          ],
+          "name": "Cost Element/GL Acct number",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 287
+        },
+        {
+          "position": [
+            0,
+            4
+          ],
+          "name": "WBS Charge Number",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 288
+        },
+        {
+          "position": [
+            0,
+            5
+          ],
+          "name": "Employee ID",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 289
+        },
+        {
+          "position": [
+            0,
+            6
+          ],
+          "name": "Capital",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 290
+        },
+        {
+          "position": [
+            0,
+            7
+          ],
+          "name": "NET Per WBS",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 291
+        },
+        {
+          "position": [
+            0,
+            8
+          ],
+          "name": "VAT Total Per WBS",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 292
+        },
+        {
+          "position": [
+            0,
+            9
+          ],
+          "name": "Gross Per WBS",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 293
+        },
+        {
+          "position": [
+            0,
+            10
+          ],
+          "name": "Approver",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 294
+        },
+        {
+          "position": [
+            0,
+            11
+          ],
+          "name": "Pre-authorised expense within preapproved limit?",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 295
+        },
+        {
+          "position": [
+            0,
+            12
+          ],
+          "name": "Tax Code (For Finance Use)",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 296
+        },
+        {
+          "position": [
+            1,
+            0
+          ],
+          "name": "Edit Row Remove Row",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 298
+        },
+        {
+          "position": [
+            1,
+            1
+          ],
+          "name": "Securitas 1226 8fl",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 301
+        },
+        {
+          "position": [
+            1,
+            2
+          ],
+          "name": "false",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 302
+        },
+        {
+          "position": [
+            1,
+            3
+          ],
+          "name": "Repairs & Maintenance-Office - 63010330",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 303
+        },
+        {
+          "position": [
+            1,
+            4
+          ],
+          "name": "W37F009",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 304
+        },
+        {
+          "position": [
+            1,
+            5
+          ],
+          "name": "",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 305
+        },
+        {
+          "position": [
+            1,
+            6
+          ],
+          "name": "",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 306
+        },
+        {
+          "position": [
+            1,
+            7
+          ],
+          "name": "118.89",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 307
+        },
+        {
+          "position": [
+            1,
+            8
+          ],
+          "name": "27.34",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 308
+        },
+        {
+          "position": [
+            1,
+            9
+          ],
+          "name": "146.23",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 309
+        },
+        {
+          "position": [
+            1,
+            10
+          ],
+          "name": "Podgorska, Svetlana (PL)",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 310
+        },
+        {
+          "position": [
+            1,
+            11
+          ],
+          "name": "true",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 311
+        },
+        {
+          "position": [
+            1,
+            12
+          ],
+          "name": "V1",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 312
+        },
+        {
+          "position": [
+            2,
+            0
+          ],
+          "name": "Edit Row Remove Row",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 314
+        },
+        {
+          "position": [
+            2,
+            1
+          ],
+          "name": "Securitas 1226 2&7fl",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 317
+        },
+        {
+          "position": [
+            2,
+            2
+          ],
+          "name": "false",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 318
+        },
+        {
+          "position": [
+            2,
+            3
+          ],
+          "name": "Repairs & Maintenance-Office - 63010330",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 319
+        },
+        {
+          "position": [
+            2,
+            4
+          ],
+          "name": "W37C001",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 320
+        },
+        {
+          "position": [
+            2,
+            5
+          ],
+          "name": "",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 321
+        },
+        {
+          "position": [
+            2,
+            6
+          ],
+          "name": "",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 322
+        },
+        {
+          "position": [
+            2,
+            7
+          ],
+          "name": "237.78",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 323
+        },
+        {
+          "position": [
+            2,
+            8
+          ],
+          "name": "54.68",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 324
+        },
+        {
+          "position": [
+            2,
+            9
+          ],
+          "name": "292.46",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 325
+        },
+        {
+          "position": [
+            2,
+            10
+          ],
+          "name": "Podgorska, Svetlana (PL)",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 326
+        },
+        {
+          "position": [
+            2,
+            11
+          ],
+          "name": "true",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 327
+        },
+        {
+          "position": [
+            2,
+            12
+          ],
+          "name": "V1",
+          "value": "",
+          "text": "",
+          "column_headers": [],
+          "node": 328
+        }
+      ]
+    }
+  ],
+  "attachment_candidates": [
+    {
+      "name": "Download Invoice_Securitas_1226_a5e3eef5-f2ef-11f1-a0ce-71cb2434c12d.pdf",
+      "visible": false,
+      "invoke_available": true
+    }
+  ],
+  "controls": [
+    {
+      "id": 35,
+      "parent": 34,
+      "type": "ComboBox",
+      "name": "Search",
+      "automation_id": "sncwsgs-typeahead-input",
+      "labelled_by": "",
+      "value": "Search",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 40,
+      "parent": 39,
+      "type": "ComboBox",
+      "name": "Choose search context",
+      "automation_id": "trigger-shnusfwaznqa-642",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 91,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Number",
+      "automation_id": "sys_readonly.sc_task.number",
+      "labelled_by": "",
+      "value": "SCTASK9633345",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 95,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Read only - cannot be modified Request item",
+      "automation_id": "sys_display.sc_task.request_item",
+      "labelled_by": "",
+      "value": "RITM6691627",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 100,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Request",
+      "automation_id": "sc_task.request_label",
+      "labelled_by": "",
+      "value": "REQ6235701",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 106,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Requested By Same value as On behalf of UNLESS the issue or need is being submitted by someone else.",
+      "automation_id": "sc_task.request.requested_for_label",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 112,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Read only - cannot be modified On Behalf Of Read only - cannot be modified. [Request item On Behalf Of]",
+      "automation_id": "sys_display.sc_task.request_item.u_on_behalf_of",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 118,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Item [Request item Item]",
+      "automation_id": "sc_task.request_item.cat_item_label",
+      "labelled_by": "",
+      "value": "Singapore Payment Request",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 124,
+      "parent": 75,
+      "type": "ComboBox",
+      "name": "Primary configuration item Primary item or service affected. By default only CIs with group associations (Support group for Incident and Problem, Assignment and Approval groups for Change) will be available when searching. To search all CIs click the Expand CI Search check box. For Incident, Problem and Change the CI group association is used to route the record.",
+      "automation_id": "sys_display.sc_task.cmdb_ci",
+      "labelled_by": "",
+      "value": " ",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 129,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Opened",
+      "automation_id": "sys_readonly.sc_task.opened_at",
+      "labelled_by": "",
+      "value": "2026-12-08 06:11:54",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 133,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Opened by",
+      "automation_id": "sc_task.opened_by_label",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 138,
+      "parent": 75,
+      "type": "ComboBox",
+      "name": "State",
+      "automation_id": "sc_task.state",
+      "labelled_by": "",
+      "value": "Open",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 143,
+      "parent": 75,
+      "type": "ComboBox",
+      "name": "Priority A calculated value base on the Impact and Urgency values. Determines the Return to Service (RTS) target for Incidents: P1-Critical*=2 hours, P2-High*=4 hours, P3-Moderate=1 business day, P4-Low=4 business days, P5-Minimal=7 business days; default target with RTS target 80%; *all P1 and P2 Incidents enter the Priority Management process, and should ONLY BE LOWERED BY PMs.",
+      "automation_id": "sc_task.priority",
+      "labelled_by": "",
+      "value": "-- None --",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 147,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Assignment group",
+      "automation_id": "sys_display.sc_task.assignment_group",
+      "labelled_by": "",
+      "value": "INTL-FINANCE-SERVICE MGMT-SINGAPORE",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 154,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Assigned to Person primarily responsible for working this task",
+      "automation_id": "sys_display.sc_task.assigned_to",
+      "labelled_by": "",
+      "value": " ",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 160,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Short description",
+      "automation_id": "sc_task.short_description",
+      "labelled_by": "",
+      "value": "Singapore Payment Request Finance Review",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 166,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Description",
+      "automation_id": "sc_task.description",
+      "labelled_by": "",
+      "value": "Please review this Payment Request. If you approve, click Close Complete.",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 169,
+      "parent": 168,
+      "type": "CheckBox",
+      "name": "Requires Reapproving?",
+      "automation_id": "ni.ni.VEa2d7c75997859bd089fab441f053af26",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 184,
+      "parent": 171,
+      "type": "ComboBox",
+      "name": "   Requested for Mandatory - must be populated before Submit, Requested for",
+      "automation_id": "sys_display.ni.VE2ad7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 193,
+      "parent": 186,
+      "type": "Edit",
+      "name": "   Reason For Expenditure Mandatory - must be populated before Submit, Reason For Expenditure",
+      "automation_id": "ni.VEaad7c75997859bd089fab441f053af2d",
+      "labelled_by": "",
+      "value": "Securitas security monitoring 1226",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 200,
+      "parent": 186,
+      "type": "ComboBox",
+      "name": "   Country Mandatory - must be populated before Submit, Country",
+      "automation_id": "sys_display.ni.VEaad7c75997859bd089fab441f053af27",
+      "labelled_by": "",
+      "value": "Poland",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 208,
+      "parent": 186,
+      "type": "ComboBox",
+      "name": "   Lockheed Martin Company Code Mandatory - must be populated before Submit, Lockheed Martin Company Code",
+      "automation_id": "sys_display.ni.VEaed7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "I108- LMGI Poland",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 224,
+      "parent": 210,
+      "type": "Edit",
+      "name": "   Supplier Name Mandatory - must be populated before Submit, Supplier Name",
+      "automation_id": "ni.VEa6d7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "Securitas Polska Sp. z o.o.",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 234,
+      "parent": 210,
+      "type": "Edit",
+      "name": "   Supplier Vendor Code Mandatory - must be populated before Submit, Supplier Vendor Code",
+      "automation_id": "ni.VE6ed7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "GI10800105",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 246,
+      "parent": 235,
+      "type": "Edit",
+      "name": "   Invoice number Mandatory - must be populated before Submit, Invoice number",
+      "automation_id": "ni.VE26d7c75997859bd089fab441f053af2a",
+      "labelled_by": "",
+      "value": "1000111261202063",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 253,
+      "parent": 235,
+      "type": "ComboBox",
+      "name": "   Currency Mandatory - must be populated before Submit, Currency",
+      "automation_id": "sys_display.ni.VE62d7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "PLN",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 257,
+      "parent": 256,
+      "type": "CheckBox",
+      "name": "Was a purchase order issued for this order",
+      "automation_id": "ni.ni.VE6ad7c75997859bd089fab441f053af3b",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 259,
+      "parent": 256,
+      "type": "CheckBox",
+      "name": "Does the Vendor require a specific Payment Reference Number?",
+      "automation_id": "ni.ni.VEaed7c75997859bd089fab441f053af2c",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 267,
+      "parent": 235,
+      "type": "Edit",
+      "name": "   Invoice date Mandatory - must be populated before Submit, Invoice date",
+      "automation_id": "ni.VEead7c75997859bd089fab441f053af3c",
+      "labelled_by": "",
+      "value": "2026-12-08",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 270,
+      "parent": 235,
+      "type": "Edit",
+      "name": "Payment Due Date",
+      "automation_id": "ni.VEaed7c75997859bd089fab441f053af26",
+      "labelled_by": "",
+      "value": "2026-12-22",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 273,
+      "parent": 235,
+      "type": "ComboBox",
+      "name": "Payment Method",
+      "automation_id": "sys_display.ni.VEeed7c75997859bd089fab441f053af3b",
+      "labelled_by": "",
+      "value": "Wire Payment",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 276,
+      "parent": 275,
+      "type": "CheckBox",
+      "name": "Does this payment require split payment?",
+      "automation_id": "ni.ni.VEaad7c75997859bd089fab441f053af2a",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 334,
+      "parent": 333,
+      "type": "CheckBox",
+      "name": "Calculate Total Amount from all charge numbers",
+      "automation_id": "ni.ni.VE2ed7c75997859bd089fab441f053af22",
+      "labelled_by": "",
+      "value": "true",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 343,
+      "parent": 329,
+      "type": "Edit",
+      "name": "NET",
+      "automation_id": "ni.VEa6d7c75997859bd089fab441f053af2b",
+      "labelled_by": "",
+      "value": "356.67",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 345,
+      "parent": 329,
+      "type": "Edit",
+      "name": "VAT",
+      "automation_id": "ni.VEa2d7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "82.02",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 347,
+      "parent": 329,
+      "type": "Edit",
+      "name": "Gross Total",
+      "automation_id": "ni.VE2ed7c75997859bd089fab441f053af28",
+      "labelled_by": "",
+      "value": "438.69",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 366,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Additional comments",
+      "automation_id": "sc_task.request_item.comments",
+      "labelled_by": "",
+      "value": "Additional comments",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 384,
+      "parent": 382,
+      "type": "ComboBox",
+      "name": "Work notes",
+      "automation_id": "activity-stream-textarea",
+      "labelled_by": "",
+      "value": "Work notes",
+      "grid": null,
+      "position": null
+    }
+  ],
+  "elements": [
+    {
+      "id": 0,
+      "parent": null,
+      "type": "Document",
+      "name": "SCTASK9633345 | Catalog Task | Service Central",
+      "automation_id": "RootWebArea",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 1,
+      "parent": 0,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 2,
+      "parent": 1,
+      "type": "Group",
+      "name": "",
+      "automation_id": "SEISMIC_ARIA_LIVE_REGION_ASSERTIVE",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 3,
+      "parent": 1,
+      "type": "Group",
+      "name": "",
+      "automation_id": "SEISMIC_ARIA_LIVE_REGION_POLITE",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 4,
+      "parent": 1,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 5,
+      "parent": 4,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 6,
+      "parent": 4,
+      "type": "Group",
+      "name": "Global skip links",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 7,
+      "parent": 6,
+      "type": "Hyperlink",
+      "name": "Skip to main content",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 8,
+      "parent": 6,
+      "type": "Hyperlink",
+      "name": "Open accessibility preferences",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 9,
+      "parent": 4,
+      "type": "Group",
+      "name": "There are 0 announcements displayed",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 10,
+      "parent": 4,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 11,
+      "parent": 4,
+      "type": "Text",
+      "name": "Unless noted below, this site supports the following Sensitive Information types: ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 12,
+      "parent": 4,
+      "type": "Button",
+      "name": "LMPI",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 13,
+      "parent": 12,
+      "type": "Hyperlink",
+      "name": "LMPI",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 14,
+      "parent": 4,
+      "type": "Button",
+      "name": "PI",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 15,
+      "parent": 14,
+      "type": "Hyperlink",
+      "name": "PI",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 16,
+      "parent": 4,
+      "type": "Button",
+      "name": "Unrestricted",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 17,
+      "parent": 16,
+      "type": "Hyperlink",
+      "name": "Unrestricted",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 18,
+      "parent": 4,
+      "type": "Group",
+      "name": "Primary",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 19,
+      "parent": 18,
+      "type": "Button",
+      "name": "My Service Central landing page",
+      "automation_id": "header-logo-link",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 20,
+      "parent": 19,
+      "type": "Image",
+      "name": "Service Central Home page",
+      "automation_id": "header-logo-image",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 21,
+      "parent": 18,
+      "type": "Group",
+      "name": "Unpinned All menu",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 22,
+      "parent": 21,
+      "type": "MenuItem",
+      "name": "All",
+      "automation_id": "d6e462a5c3533010cbd77096e940dd8c",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 23,
+      "parent": 18,
+      "type": "Group",
+      "name": "Unpinned Favorites menu",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 24,
+      "parent": 23,
+      "type": "MenuItem",
+      "name": "Favorites",
+      "automation_id": "1b682fe1c3133010cbd77096e940dd18",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 25,
+      "parent": 18,
+      "type": "Group",
+      "name": "Unpinned History menu",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 26,
+      "parent": 25,
+      "type": "MenuItem",
+      "name": "History",
+      "automation_id": "c51543a5c3133010cbd77096e940dd43",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 27,
+      "parent": 18,
+      "type": "Group",
+      "name": "Unpinned Workspaces menu",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 28,
+      "parent": 18,
+      "type": "Group",
+      "name": "More menus",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 29,
+      "parent": 28,
+      "type": "MenuItem",
+      "name": "More menus",
+      "automation_id": "nav-overflow",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 30,
+      "parent": 18,
+      "type": "Menu",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 31,
+      "parent": 18,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 32,
+      "parent": 31,
+      "type": "Text",
+      "name": "Service Central - SCTASK9633345 | Catalog Task",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 33,
+      "parent": 31,
+      "type": "Button",
+      "name": "Create favorite for Service Central - SCTASK9633345 | Catalog Task",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 34,
+      "parent": 18,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 35,
+      "parent": 34,
+      "type": "ComboBox",
+      "name": "Search",
+      "automation_id": "sncwsgs-typeahead-input",
+      "labelled_by": "",
+      "value": "Search",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 36,
+      "parent": 34,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 37,
+      "parent": 36,
+      "type": "Text",
+      "name": "No exact match. Press Enter for full results.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 38,
+      "parent": 34,
+      "type": "Group",
+      "name": "",
+      "automation_id": "global-search-context-control",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 39,
+      "parent": 38,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 40,
+      "parent": 39,
+      "type": "ComboBox",
+      "name": "Choose search context",
+      "automation_id": "trigger-shnusfwaznqa-642",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 41,
+      "parent": 18,
+      "type": "Button",
+      "name": "Service Central Portal",
+      "automation_id": "Svc_Portal_icon",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 42,
+      "parent": 18,
+      "type": "Button",
+      "name": "Report Service Central Performance Issue",
+      "automation_id": "SC_Performance_icon",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 43,
+      "parent": 18,
+      "type": "Button",
+      "name": "Show help",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 44,
+      "parent": 18,
+      "type": "Button",
+      "name": "Show notifications",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 45,
+      "parent": 18,
+      "type": "Button",
+      "name": "Kiew, Rayren (SG): Available",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 46,
+      "parent": 45,
+      "type": "Image",
+      "name": "Kiew, Rayren (SG) is Available",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 47,
+      "parent": 4,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 48,
+      "parent": 47,
+      "type": "Document",
+      "name": "Main Content",
+      "automation_id": "gsft_main",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 49,
+      "parent": 48,
+      "type": "Document",
+      "name": "SCTASK9633345 | Catalog Task | Service Central",
+      "automation_id": "RootWebArea",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 50,
+      "parent": 49,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 51,
+      "parent": 50,
+      "type": "Group",
+      "name": "",
+      "automation_id": "html_page_aria_live_polite",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 52,
+      "parent": 50,
+      "type": "Group",
+      "name": "",
+      "automation_id": "html_page_aria_live_assertive",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 53,
+      "parent": 52,
+      "type": "Text",
+      "name": "All activities are displayed",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 54,
+      "parent": 50,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 55,
+      "parent": 54,
+      "type": "Hyperlink",
+      "name": "Back",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 56,
+      "parent": 54,
+      "type": "Button",
+      "name": "additional actions",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 57,
+      "parent": 56,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 58,
+      "parent": 54,
+      "type": "Text",
+      "name": "Catalog Task SCTASK9633345",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 59,
+      "parent": 58,
+      "type": "Button",
+      "name": "Catalog Task SCTASK9633345",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 60,
+      "parent": 54,
+      "type": "Button",
+      "name": "Manage Attachments",
+      "automation_id": "header_add_attachment",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 61,
+      "parent": 54,
+      "type": "Button",
+      "name": "Go to Activity Stream",
+      "automation_id": "form_stream",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 62,
+      "parent": 54,
+      "type": "Button",
+      "name": "Personalize Form",
+      "automation_id": "togglePersonalizeForm",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 63,
+      "parent": 62,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 64,
+      "parent": 62,
+      "type": "Text",
+      "name": "Personalize Form",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 65,
+      "parent": 54,
+      "type": "Button",
+      "name": "More options",
+      "automation_id": "toggleMoreOptions",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 66,
+      "parent": 54,
+      "type": "Button",
+      "name": "Follow",
+      "automation_id": "notificationFollowWidgetAction",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 67,
+      "parent": 54,
+      "type": "Button",
+      "name": "Update Task",
+      "automation_id": "sysverb_update",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 68,
+      "parent": 54,
+      "type": "Button",
+      "name": "Complete Task",
+      "automation_id": "close_sc_task",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 69,
+      "parent": 54,
+      "type": "Button",
+      "name": "Cancel/Reject Task",
+      "automation_id": "cancel_sc_task",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 70,
+      "parent": 54,
+      "type": "Button",
+      "name": "Skip Task",
+      "automation_id": "skip_sc_task",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 71,
+      "parent": 54,
+      "type": "Button",
+      "name": "Top of list displayed",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 72,
+      "parent": 54,
+      "type": "Hyperlink",
+      "name": "Next record (2 of 18)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 73,
+      "parent": 50,
+      "type": "List",
+      "name": "",
+      "automation_id": "header_attachment_list",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 74,
+      "parent": 73,
+      "type": "ListItem",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 75,
+      "parent": 50,
+      "type": "Group",
+      "name": "Catalog Task form section",
+      "automation_id": "8687fbccc611229100727249a775cc31",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 76,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 77,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 78,
+      "parent": 77,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.u_sip_label",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 79,
+      "parent": 77,
+      "type": "Text",
+      "name": "Data Classification",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 80,
+      "parent": 75,
+      "type": "Text",
+      "name": "Unlock Data Classification",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 81,
+      "parent": 75,
+      "type": "Button",
+      "name": "Unlock Data Classification",
+      "automation_id": "sc_task.u_sip_label_unlock",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 82,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "sc_task.u_sip_label_nonedit",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 83,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 84,
+      "parent": 83,
+      "type": "Text",
+      "name": "The Classification displayed applies to the entirety of this record, which includes the Requested Item, and all child Catalog Task(s). Updates to the Data Classification made at this level will affect all related Catalog Task record(s), Approval(s) and the parent Request Item record. See ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 85,
+      "parent": 83,
+      "type": "Hyperlink",
+      "name": "CRX-015",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 86,
+      "parent": 83,
+      "type": "Text",
+      "name": " for more information.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 87,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 88,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 89,
+      "parent": 88,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.number",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 90,
+      "parent": 88,
+      "type": "Text",
+      "name": "Number",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 91,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Number",
+      "automation_id": "sys_readonly.sc_task.number",
+      "labelled_by": "",
+      "value": "SCTASK9633345",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 92,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 93,
+      "parent": 92,
+      "type": "Group",
+      "name": "Read only - cannot be modified",
+      "automation_id": "status.sc_task.request_item",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 94,
+      "parent": 92,
+      "type": "Text",
+      "name": "Request item",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 95,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Read only - cannot be modified Request item",
+      "automation_id": "sys_display.sc_task.request_item",
+      "labelled_by": "",
+      "value": "RITM6691627",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 96,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: Request item",
+      "automation_id": "viewr.sc_task.request_item",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 97,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 98,
+      "parent": 97,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.request",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 99,
+      "parent": 97,
+      "type": "Text",
+      "name": "Request",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 100,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Request",
+      "automation_id": "sc_task.request_label",
+      "labelled_by": "",
+      "value": "REQ6235701",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 101,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: Request",
+      "automation_id": "viewr.sc_task.request",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 102,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 103,
+      "parent": 102,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.request.requested_for",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 104,
+      "parent": 102,
+      "type": "Text",
+      "name": "Requested By",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 105,
+      "parent": 102,
+      "type": "Button",
+      "name": "Same value as On behalf of UNLESS the issue or need is being submitted by someone else.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 106,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Requested By Same value as On behalf of UNLESS the issue or need is being submitted by someone else.",
+      "automation_id": "sc_task.request.requested_for_label",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 107,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: Requested By",
+      "automation_id": "viewr.sc_task.request.requested_for",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 108,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 109,
+      "parent": 108,
+      "type": "Group",
+      "name": "Read only - cannot be modified",
+      "automation_id": "status.sc_task.request_item.u_on_behalf_of",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 110,
+      "parent": 108,
+      "type": "Text",
+      "name": "On Behalf Of",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 111,
+      "parent": 108,
+      "type": "Button",
+      "name": "Read only - cannot be modified. [Request item On Behalf Of]",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 112,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Read only - cannot be modified On Behalf Of Read only - cannot be modified. [Request item On Behalf Of]",
+      "automation_id": "sys_display.sc_task.request_item.u_on_behalf_of",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 113,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: On Behalf Of",
+      "automation_id": "viewr.sc_task.request_item.u_on_behalf_of",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 114,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 115,
+      "parent": 114,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.request_item.cat_item",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 116,
+      "parent": 114,
+      "type": "Text",
+      "name": "Item",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 117,
+      "parent": 114,
+      "type": "Button",
+      "name": "[Request item Item]",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 118,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Item [Request item Item]",
+      "automation_id": "sc_task.request_item.cat_item_label",
+      "labelled_by": "",
+      "value": "Singapore Payment Request",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 119,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: Item",
+      "automation_id": "viewr.sc_task.request_item.cat_item",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 120,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 121,
+      "parent": 120,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.cmdb_ci",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 122,
+      "parent": 120,
+      "type": "Text",
+      "name": "Primary configuration item",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 123,
+      "parent": 120,
+      "type": "Button",
+      "name": "Primary item or service affected. By default only CIs with group associations (Support group for Incident and Problem, Assignment and Approval groups for Change) will be available when searching. To search all CIs click the Expand CI Search check box. For Incident, Problem and Change the CI group association is used to route the record.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 124,
+      "parent": 75,
+      "type": "ComboBox",
+      "name": "Primary configuration item Primary item or service affected. By default only CIs with group associations (Support group for Incident and Problem, Assignment and Approval groups for Change) will be available when searching. To search all CIs click the Expand CI Search check box. For Incident, Problem and Change the CI group association is used to route the record.",
+      "automation_id": "sys_display.sc_task.cmdb_ci",
+      "labelled_by": "",
+      "value": " ",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 125,
+      "parent": 75,
+      "type": "Button",
+      "name": "Look up value for field: Primary configuration item",
+      "automation_id": "lookup.sc_task.cmdb_ci",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 126,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 127,
+      "parent": 126,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.opened_at",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 128,
+      "parent": 126,
+      "type": "Text",
+      "name": "Opened",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 129,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Opened",
+      "automation_id": "sys_readonly.sc_task.opened_at",
+      "labelled_by": "",
+      "value": "2026-12-08 06:11:54",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 130,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 131,
+      "parent": 130,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.opened_by",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 132,
+      "parent": 130,
+      "type": "Text",
+      "name": "Opened by",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 133,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Opened by",
+      "automation_id": "sc_task.opened_by_label",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 134,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: Opened by",
+      "automation_id": "viewr.sc_task.opened_by",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 135,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 136,
+      "parent": 135,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.state",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 137,
+      "parent": 135,
+      "type": "Text",
+      "name": "State",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 138,
+      "parent": 75,
+      "type": "ComboBox",
+      "name": "State",
+      "automation_id": "sc_task.state",
+      "labelled_by": "",
+      "value": "Open",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 139,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 140,
+      "parent": 139,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.priority",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 141,
+      "parent": 139,
+      "type": "Text",
+      "name": "Priority",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 142,
+      "parent": 139,
+      "type": "Button",
+      "name": "A calculated value base on the Impact and Urgency values. Determines the Return to Service (RTS) target for Incidents: P1-Critical*=2 hours, P2-High*=4 hours, P3-Moderate=1 business day, P4-Low=4 business days, P5-Minimal=7 business days; default target with RTS target 80%; *all P1 and P2 Incidents enter the Priority Management process, and should ONLY BE LOWERED BY PMs.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 143,
+      "parent": 75,
+      "type": "ComboBox",
+      "name": "Priority A calculated value base on the Impact and Urgency values. Determines the Return to Service (RTS) target for Incidents: P1-Critical*=2 hours, P2-High*=4 hours, P3-Moderate=1 business day, P4-Low=4 business days, P5-Minimal=7 business days; default target with RTS target 80%; *all P1 and P2 Incidents enter the Priority Management process, and should ONLY BE LOWERED BY PMs.",
+      "automation_id": "sc_task.priority",
+      "labelled_by": "",
+      "value": "-- None --",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 144,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 145,
+      "parent": 144,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.assignment_group",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 146,
+      "parent": 144,
+      "type": "Text",
+      "name": "Assignment group",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 147,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Assignment group",
+      "automation_id": "sys_display.sc_task.assignment_group",
+      "labelled_by": "",
+      "value": "INTL-FINANCE-SERVICE MGMT-SINGAPORE",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 148,
+      "parent": 75,
+      "type": "Button",
+      "name": "Look up value for field: Assignment group",
+      "automation_id": "lookup.sc_task.assignment_group",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 149,
+      "parent": 75,
+      "type": "Button",
+      "name": "Preview record for field: Assignment group",
+      "automation_id": "viewr.sc_task.assignment_group",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 150,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 151,
+      "parent": 150,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.assigned_to",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 152,
+      "parent": 150,
+      "type": "Text",
+      "name": "Assigned to",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 153,
+      "parent": 150,
+      "type": "Button",
+      "name": "Person primarily responsible for working this task",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 154,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Assigned to Person primarily responsible for working this task",
+      "automation_id": "sys_display.sc_task.assigned_to",
+      "labelled_by": "",
+      "value": " ",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 155,
+      "parent": 75,
+      "type": "Button",
+      "name": "Look up value for field: Assigned to",
+      "automation_id": "lookup.sc_task.assigned_to",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 156,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 157,
+      "parent": 156,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.short_description",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 158,
+      "parent": 157,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 159,
+      "parent": 156,
+      "type": "Text",
+      "name": "Short description",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 160,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Short description",
+      "automation_id": "sc_task.short_description",
+      "labelled_by": "",
+      "value": "Singapore Payment Request Finance Review",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 161,
+      "parent": 75,
+      "type": "Button",
+      "name": "Suggestion",
+      "automation_id": "lookup.sc_task.short_description",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 162,
+      "parent": 75,
+      "type": "Hyperlink",
+      "name": " Search Knowledge To activate press Enter. On Enter opens in a new window",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 163,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 164,
+      "parent": 163,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.description",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 165,
+      "parent": 163,
+      "type": "Text",
+      "name": "Description",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 166,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Description",
+      "automation_id": "sc_task.description",
+      "labelled_by": "",
+      "value": "Please review this Payment Request. If you approve, click Close Complete.",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 167,
+      "parent": 75,
+      "type": "Text",
+      "name": "Variables",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 168,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 169,
+      "parent": 168,
+      "type": "CheckBox",
+      "name": "Requires Reapproving?",
+      "automation_id": "ni.ni.VEa2d7c75997859bd089fab441f053af26",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 170,
+      "parent": 168,
+      "type": "Text",
+      "name": "Requires Reapproving?",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 171,
+      "parent": 75,
+      "type": "Group",
+      "name": "Requester Information Requested for Mandatory - must be populated before Submit, Requested for  More information about Requested for Search by Name, User Name, Email, Employee Number Podgorska, Svetlana (PL)  View (Opens reference record in current window)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 172,
+      "parent": 171,
+      "type": "Group",
+      "name": "Requester Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 173,
+      "parent": 172,
+      "type": "Button",
+      "name": "Requester Information",
+      "automation_id": "img_ede8a7c8db75df009231307f7c961945",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 174,
+      "parent": 172,
+      "type": "Text",
+      "name": "Requester Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 175,
+      "parent": 171,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VE2ad7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 176,
+      "parent": 175,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 177,
+      "parent": 175,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 178,
+      "parent": 175,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 179,
+      "parent": 171,
+      "type": "Text",
+      "name": "Requested for",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 180,
+      "parent": 171,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Requested for",
+      "automation_id": "status.button.ni.VE2ad7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 181,
+      "parent": 171,
+      "type": "Button",
+      "name": " More information about Requested for",
+      "automation_id": "question_help_ni_VE2ad7c75997859bd089fab441f053af23_toggle",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 182,
+      "parent": 171,
+      "type": "Group",
+      "name": "",
+      "automation_id": "question_help_ni_VE2ad7c75997859bd089fab441f053af23_toggle_value",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 183,
+      "parent": 182,
+      "type": "Text",
+      "name": "Search by Name, User Name, Email, Employee Number",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 184,
+      "parent": 171,
+      "type": "ComboBox",
+      "name": "   Requested for Mandatory - must be populated before Submit, Requested for",
+      "automation_id": "sys_display.ni.VE2ad7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "Podgorska, Svetlana (PL)",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 185,
+      "parent": 171,
+      "type": "Hyperlink",
+      "name": " View (Opens reference record in current window)",
+      "automation_id": "ni.VE2ad7c75997859bd089fab441f053af23LINK.info",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 186,
+      "parent": 75,
+      "type": "Group",
+      "name": "Reason For Expenditure Mandatory - must be populated before Submit, Reason For Expenditure Securitas security monitoring 1226 Country Mandatory - must be populated before Submit, Country Poland  View (Opens reference record in current window) Lockheed Martin Company Code Mandatory - must be populated before Submit, Lockheed Martin Company Code I108- LMGI Poland  View (Opens reference record in current window)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 187,
+      "parent": 186,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VEaad7c75997859bd089fab441f053af2d",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 188,
+      "parent": 187,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 189,
+      "parent": 187,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 190,
+      "parent": 187,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 191,
+      "parent": 186,
+      "type": "Text",
+      "name": "Reason For Expenditure",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 192,
+      "parent": 186,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Reason For Expenditure",
+      "automation_id": "status.button.ni.VEaad7c75997859bd089fab441f053af2d",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 193,
+      "parent": 186,
+      "type": "Edit",
+      "name": "   Reason For Expenditure Mandatory - must be populated before Submit, Reason For Expenditure",
+      "automation_id": "ni.VEaad7c75997859bd089fab441f053af2d",
+      "labelled_by": "",
+      "value": "Securitas security monitoring 1226",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 194,
+      "parent": 186,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VEaad7c75997859bd089fab441f053af27",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 195,
+      "parent": 194,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 196,
+      "parent": 194,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 197,
+      "parent": 194,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 198,
+      "parent": 186,
+      "type": "Text",
+      "name": "Country",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 199,
+      "parent": 186,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Country",
+      "automation_id": "status.button.ni.VEaad7c75997859bd089fab441f053af27",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 200,
+      "parent": 186,
+      "type": "ComboBox",
+      "name": "   Country Mandatory - must be populated before Submit, Country",
+      "automation_id": "sys_display.ni.VEaad7c75997859bd089fab441f053af27",
+      "labelled_by": "",
+      "value": "Poland",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 201,
+      "parent": 186,
+      "type": "Hyperlink",
+      "name": " View (Opens reference record in current window)",
+      "automation_id": "ni.VEaad7c75997859bd089fab441f053af27LINK.info",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 202,
+      "parent": 186,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VEaed7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 203,
+      "parent": 202,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 204,
+      "parent": 202,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 205,
+      "parent": 202,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 206,
+      "parent": 186,
+      "type": "Text",
+      "name": "Lockheed Martin Company Code",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 207,
+      "parent": 186,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Lockheed Martin Company Code",
+      "automation_id": "status.button.ni.VEaed7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 208,
+      "parent": 186,
+      "type": "ComboBox",
+      "name": "   Lockheed Martin Company Code Mandatory - must be populated before Submit, Lockheed Martin Company Code",
+      "automation_id": "sys_display.ni.VEaed7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "I108- LMGI Poland",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 209,
+      "parent": 186,
+      "type": "Hyperlink",
+      "name": " View (Opens reference record in current window)",
+      "automation_id": "ni.VEaed7c75997859bd089fab441f053af23LINK.info",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 210,
+      "parent": 75,
+      "type": "Group",
+      "name": "Supplier Information Supplier Name Mandatory - must be populated before Submit, Supplier Name  More information about Supplier Name Supplier Name should not include the Vendor Code. Securitas Polska Sp. z o.o. Supplier Vendor Code Mandatory - must be populated before Submit, Supplier Vendor Code  More information about Supplier Vendor Code Vendor Code should not include the Suppliers Name. GI10800105",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 211,
+      "parent": 210,
+      "type": "Group",
+      "name": "Supplier Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 212,
+      "parent": 211,
+      "type": "Button",
+      "name": "Supplier Information",
+      "automation_id": "img_20b1e8dc97131e108541f217f053af91",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 213,
+      "parent": 211,
+      "type": "Text",
+      "name": "Supplier Information Mandatory - must be populated before Submit, Supplier Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 214,
+      "parent": 213,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Supplier Information",
+      "automation_id": "status.button.ni.VE20b1e8dc97131e108541f217f053af91",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 215,
+      "parent": 210,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VEa6d7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 216,
+      "parent": 215,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 217,
+      "parent": 215,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 218,
+      "parent": 215,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 219,
+      "parent": 210,
+      "type": "Text",
+      "name": "Supplier Name",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 220,
+      "parent": 210,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Supplier Name",
+      "automation_id": "status.button.ni.VEa6d7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 221,
+      "parent": 210,
+      "type": "Button",
+      "name": " More information about Supplier Name",
+      "automation_id": "question_help_ni_VEa6d7c75997859bd089fab441f053af25_toggle",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 222,
+      "parent": 210,
+      "type": "Group",
+      "name": "",
+      "automation_id": "question_help_ni_VEa6d7c75997859bd089fab441f053af25_toggle_value",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 223,
+      "parent": 222,
+      "type": "Text",
+      "name": "Supplier Name should not include the Vendor Code.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 224,
+      "parent": 210,
+      "type": "Edit",
+      "name": "   Supplier Name Mandatory - must be populated before Submit, Supplier Name",
+      "automation_id": "ni.VEa6d7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "Securitas Polska Sp. z o.o.",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 225,
+      "parent": 210,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VE6ed7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 226,
+      "parent": 225,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 227,
+      "parent": 225,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 228,
+      "parent": 225,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 229,
+      "parent": 210,
+      "type": "Text",
+      "name": "Supplier Vendor Code",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 230,
+      "parent": 210,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Supplier Vendor Code",
+      "automation_id": "status.button.ni.VE6ed7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 231,
+      "parent": 210,
+      "type": "Button",
+      "name": " More information about Supplier Vendor Code",
+      "automation_id": "question_help_ni_VE6ed7c75997859bd089fab441f053af3d_toggle",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 232,
+      "parent": 210,
+      "type": "Group",
+      "name": "",
+      "automation_id": "question_help_ni_VE6ed7c75997859bd089fab441f053af3d_toggle_value",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 233,
+      "parent": 232,
+      "type": "Text",
+      "name": "Vendor Code should not include the Suppliers Name.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 234,
+      "parent": 210,
+      "type": "Edit",
+      "name": "   Supplier Vendor Code Mandatory - must be populated before Submit, Supplier Vendor Code",
+      "automation_id": "ni.VE6ed7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "GI10800105",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 235,
+      "parent": 75,
+      "type": "Group",
+      "name": "Invoice Information Invoice number Mandatory - must be populated before Submit, Invoice number 1000111261202063 Currency Mandatory - must be populated before Submit, Currency PLN  View (Opens reference record in current window) Invoice date Mandatory - must be populated before Submit, Invoice date 2026-12-08  Choose date... Payment Due Date 2026-12-22  Choose date... Payment Method Wire Payment  View (Opens reference record in current window)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 236,
+      "parent": 235,
+      "type": "Group",
+      "name": "Invoice Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 237,
+      "parent": 236,
+      "type": "Button",
+      "name": "Invoice Information",
+      "automation_id": "img_94b42cd497531e108541f217f053af45",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 238,
+      "parent": 236,
+      "type": "Text",
+      "name": "Invoice Information Mandatory - must be populated before Submit, Invoice Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 239,
+      "parent": 238,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Invoice Information",
+      "automation_id": "status.button.ni.VE94b42cd497531e108541f217f053af45",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 240,
+      "parent": 235,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VE26d7c75997859bd089fab441f053af2a",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 241,
+      "parent": 240,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 242,
+      "parent": 240,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 243,
+      "parent": 240,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 244,
+      "parent": 235,
+      "type": "Text",
+      "name": "Invoice number",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 245,
+      "parent": 235,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Invoice number",
+      "automation_id": "status.button.ni.VE26d7c75997859bd089fab441f053af2a",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 246,
+      "parent": 235,
+      "type": "Edit",
+      "name": "   Invoice number Mandatory - must be populated before Submit, Invoice number",
+      "automation_id": "ni.VE26d7c75997859bd089fab441f053af2a",
+      "labelled_by": "",
+      "value": "1000111261202063",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 247,
+      "parent": 235,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VE62d7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 248,
+      "parent": 247,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 249,
+      "parent": 247,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 250,
+      "parent": 247,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 251,
+      "parent": 235,
+      "type": "Text",
+      "name": "Currency",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 252,
+      "parent": 235,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Currency",
+      "automation_id": "status.button.ni.VE62d7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 253,
+      "parent": 235,
+      "type": "ComboBox",
+      "name": "   Currency Mandatory - must be populated before Submit, Currency",
+      "automation_id": "sys_display.ni.VE62d7c75997859bd089fab441f053af3d",
+      "labelled_by": "",
+      "value": "PLN",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 254,
+      "parent": 235,
+      "type": "Hyperlink",
+      "name": " View (Opens reference record in current window)",
+      "automation_id": "ni.VE62d7c75997859bd089fab441f053af3dLINK.info",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 255,
+      "parent": 235,
+      "type": "Text",
+      "name": "Options",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 256,
+      "parent": 235,
+      "type": "Group",
+      "name": "Options",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 257,
+      "parent": 256,
+      "type": "CheckBox",
+      "name": "Was a purchase order issued for this order",
+      "automation_id": "ni.ni.VE6ad7c75997859bd089fab441f053af3b",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 258,
+      "parent": 256,
+      "type": "Text",
+      "name": "Was a purchase order issued for this order",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 259,
+      "parent": 256,
+      "type": "CheckBox",
+      "name": "Does the Vendor require a specific Payment Reference Number?",
+      "automation_id": "ni.ni.VEaed7c75997859bd089fab441f053af2c",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 260,
+      "parent": 256,
+      "type": "Text",
+      "name": "Does the Vendor require a specific Payment Reference Number?",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 261,
+      "parent": 235,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VEead7c75997859bd089fab441f053af3c",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 262,
+      "parent": 261,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 263,
+      "parent": 261,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 264,
+      "parent": 261,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 265,
+      "parent": 235,
+      "type": "Text",
+      "name": "Invoice date",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 266,
+      "parent": 235,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Invoice date",
+      "automation_id": "status.button.ni.VEead7c75997859bd089fab441f053af3c",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 267,
+      "parent": 235,
+      "type": "Edit",
+      "name": "   Invoice date Mandatory - must be populated before Submit, Invoice date",
+      "automation_id": "ni.VEead7c75997859bd089fab441f053af3c",
+      "labelled_by": "",
+      "value": "2026-12-08",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 268,
+      "parent": 235,
+      "type": "Hyperlink",
+      "name": " Choose date...",
+      "automation_id": "ni.ni.VEead7c75997859bd089fab441f053af3c.ui_policy_sensitive",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 269,
+      "parent": 235,
+      "type": "Text",
+      "name": "Payment Due Date",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 270,
+      "parent": 235,
+      "type": "Edit",
+      "name": "Payment Due Date",
+      "automation_id": "ni.VEaed7c75997859bd089fab441f053af26",
+      "labelled_by": "",
+      "value": "2026-12-22",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 271,
+      "parent": 235,
+      "type": "Hyperlink",
+      "name": " Choose date...",
+      "automation_id": "ni.ni.VEaed7c75997859bd089fab441f053af26.ui_policy_sensitive",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 272,
+      "parent": 235,
+      "type": "Text",
+      "name": "Payment Method",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 273,
+      "parent": 235,
+      "type": "ComboBox",
+      "name": "Payment Method",
+      "automation_id": "sys_display.ni.VEeed7c75997859bd089fab441f053af3b",
+      "labelled_by": "",
+      "value": "Wire Payment",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 274,
+      "parent": 235,
+      "type": "Hyperlink",
+      "name": " View (Opens reference record in current window)",
+      "automation_id": "ni.VEeed7c75997859bd089fab441f053af3bLINK.info",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 275,
+      "parent": 235,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 276,
+      "parent": 275,
+      "type": "CheckBox",
+      "name": "Does this payment require split payment?",
+      "automation_id": "ni.ni.VEaad7c75997859bd089fab441f053af2a",
+      "labelled_by": "",
+      "value": "false",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 277,
+      "parent": 275,
+      "type": "Text",
+      "name": "Does this payment require split payment?",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 278,
+      "parent": 75,
+      "type": "Group",
+      "name": "No. of Charge Numbers Add a row for No. of Charge Numbers Remove all rows for No. of Charge Numbers",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 279,
+      "parent": 278,
+      "type": "Text",
+      "name": "No. of Charge Numbers",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 280,
+      "parent": 278,
+      "type": "Button",
+      "name": "Add a row for No. of Charge Numbers",
+      "automation_id": "1b386a2097d752508541f217f053af5bAdd",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 281,
+      "parent": 278,
+      "type": "Button",
+      "name": "Remove all rows for No. of Charge Numbers",
+      "automation_id": "77d7cb5997859bd089fab441f053af941b386a2097d752508541f217f053af5bremoveAllRows",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 282,
+      "parent": 278,
+      "type": "Table",
+      "name": "",
+      "automation_id": "1b386a2097d752508541f217f053af5b_table",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 283,
+      "parent": 282,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 284,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Actions",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 285,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Description",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 286,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Unallowable?",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": 287,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Cost Element/GL Acct number",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": 288,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "WBS Charge Number",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": 289,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Employee ID",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": 290,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Capital",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        6
+      ]
+    },
+    {
+      "id": 291,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "NET Per WBS",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        7
+      ]
+    },
+    {
+      "id": 292,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "VAT Total Per WBS",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": 293,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Gross Per WBS",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": 294,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Approver",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        10
+      ]
+    },
+    {
+      "id": 295,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Pre-authorised expense within preapproved limit?",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        11
+      ]
+    },
+    {
+      "id": 296,
+      "parent": 283,
+      "type": "DataItem",
+      "name": "Tax Code (For Finance Use)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        0,
+        12
+      ]
+    },
+    {
+      "id": 297,
+      "parent": 282,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "row__1bdd25fa-9d43-4226-8263-546f3a4f75cf",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 298,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "Edit Row Remove Row",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": 299,
+      "parent": 298,
+      "type": "Button",
+      "name": "Edit Row",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 300,
+      "parent": 298,
+      "type": "Button",
+      "name": "Remove Row",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 301,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "Securitas 1226 8fl",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 302,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "false",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 303,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "Repairs & Maintenance-Office - 63010330",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 304,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "W37F009",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": 305,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": 306,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": 307,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "118.89",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": 308,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "27.34",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": 309,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "146.23",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": 310,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "Podgorska, Svetlana (PL)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        10
+      ]
+    },
+    {
+      "id": 311,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "true",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": 312,
+      "parent": 297,
+      "type": "DataItem",
+      "name": "V1",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        1,
+        12
+      ]
+    },
+    {
+      "id": 313,
+      "parent": 282,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "row__7d48513b-8e90-4e15-b4d0-682e3e5a3364",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 314,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "Edit Row Remove Row",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": 315,
+      "parent": 314,
+      "type": "Button",
+      "name": "Edit Row",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 316,
+      "parent": 314,
+      "type": "Button",
+      "name": "Remove Row",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": null
+    },
+    {
+      "id": 317,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "Securitas 1226 2&7fl",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": 318,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "false",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": 319,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "Repairs & Maintenance-Office - 63010330",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 320,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "W37C001",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": 321,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": 322,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": 323,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "237.78",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": 324,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "54.68",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        8
+      ]
+    },
+    {
+      "id": 325,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "292.46",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": 326,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "Podgorska, Svetlana (PL)",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        10
+      ]
+    },
+    {
+      "id": 327,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "true",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": 328,
+      "parent": 313,
+      "type": "DataItem",
+      "name": "V1",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": 282,
+      "position": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": 329,
+      "parent": 75,
+      "type": "Group",
+      "name": "Payment Information NET 356.67 VAT 82.02 Gross Total 438.69",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 330,
+      "parent": 329,
+      "type": "Group",
+      "name": "Payment Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 331,
+      "parent": 330,
+      "type": "Button",
+      "name": "Payment Information",
+      "automation_id": "img_68120918971f1e108541f217f053af6b",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 332,
+      "parent": 330,
+      "type": "Text",
+      "name": "Payment Information",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 333,
+      "parent": 329,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 334,
+      "parent": 333,
+      "type": "CheckBox",
+      "name": "Calculate Total Amount from all charge numbers",
+      "automation_id": "ni.ni.VE2ed7c75997859bd089fab441f053af22",
+      "labelled_by": "",
+      "value": "true",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 335,
+      "parent": 333,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VE2ed7c75997859bd089fab441f053af22",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 336,
+      "parent": 335,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 337,
+      "parent": 335,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 338,
+      "parent": 335,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 339,
+      "parent": 333,
+      "type": "Group",
+      "name": "Check after entering all Charge Codes",
+      "automation_id": "ni.ni.VE2ed7c75997859bd089fab441f053af22_label",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 340,
+      "parent": 339,
+      "type": "Text",
+      "name": "Calculate Total Amount from all charge numbers",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 341,
+      "parent": 333,
+      "type": "Button",
+      "name": "Required - must be checked before Submit, Calculate Total Amount from all charge numbers",
+      "automation_id": "status.button.ni.VE2ed7c75997859bd089fab441f053af22",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 342,
+      "parent": 329,
+      "type": "Text",
+      "name": "NET",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 343,
+      "parent": 329,
+      "type": "Edit",
+      "name": "NET",
+      "automation_id": "ni.VEa6d7c75997859bd089fab441f053af2b",
+      "labelled_by": "",
+      "value": "356.67",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 344,
+      "parent": 329,
+      "type": "Text",
+      "name": "VAT",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 345,
+      "parent": 329,
+      "type": "Edit",
+      "name": "VAT",
+      "automation_id": "ni.VEa2d7c75997859bd089fab441f053af23",
+      "labelled_by": "",
+      "value": "82.02",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 346,
+      "parent": 329,
+      "type": "Text",
+      "name": "Gross Total",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 347,
+      "parent": 329,
+      "type": "Edit",
+      "name": "Gross Total",
+      "automation_id": "ni.VE2ed7c75997859bd089fab441f053af28",
+      "labelled_by": "",
+      "value": "438.69",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 348,
+      "parent": 75,
+      "type": "Group",
+      "name": "Attachments Add Invoice and Additional Approvals Mandatory - must be populated before Submit, Add Invoice and Additional Approvals Download Invoice_Securitas_1226_a5e3eef5-f2ef-11f1-a0ce-71cb2434c12d.pdf Update Attachment Delete attachment",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 349,
+      "parent": 348,
+      "type": "Group",
+      "name": "Attachments",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 350,
+      "parent": 349,
+      "type": "Button",
+      "name": "Attachments",
+      "automation_id": "img_ce56951c97df1e108541f217f053af5b",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 351,
+      "parent": 349,
+      "type": "Text",
+      "name": "Attachments",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 352,
+      "parent": 348,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.ni.VE2ed7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 353,
+      "parent": 352,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 354,
+      "parent": 352,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 355,
+      "parent": 352,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 356,
+      "parent": 348,
+      "type": "Text",
+      "name": "Add Invoice and Additional Approvals",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 357,
+      "parent": 348,
+      "type": "Button",
+      "name": "Mandatory - must be populated before Submit, Add Invoice and Additional Approvals",
+      "automation_id": "status.button.ni.VE2ed7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 358,
+      "parent": 348,
+      "type": "Hyperlink",
+      "name": "Download Invoice_Securitas_1226_a5e3eef5-f2ef-11f1-a0ce-71cb2434c12d.pdf",
+      "automation_id": "sc_attachment_link_ni.VE2ed7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 359,
+      "parent": 348,
+      "type": "Hyperlink",
+      "name": "Update Attachment",
+      "automation_id": "sc_attachment_upload_ni.VE2ed7c75997859bd089fab441f053af25",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 360,
+      "parent": 348,
+      "type": "Hyperlink",
+      "name": "Delete attachment",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 361,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 362,
+      "parent": 361,
+      "type": "Text",
+      "name": "Requested Item Comments",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 363,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.request_item.comments",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 364,
+      "parent": 75,
+      "type": "Text",
+      "name": "Additional comments",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 365,
+      "parent": 75,
+      "type": "Button",
+      "name": "Journaled field, shared with the end user",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 366,
+      "parent": 75,
+      "type": "Edit",
+      "name": "Additional comments",
+      "automation_id": "sc_task.request_item.comments",
+      "labelled_by": "",
+      "value": "Additional comments",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 367,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 368,
+      "parent": 367,
+      "type": "Text",
+      "name": "Use 'Save' or 'Update' to add Additional Comments.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 369,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 370,
+      "parent": 369,
+      "type": "Text",
+      "name": "You are in \"Default view\"; \"Enhanced\" View is recommended. Details: 'Additional comments (Customer visible)' entered and saved to this field, which is a RITM field, will display on the associated RITM and any SCTASKs associated with the RITM when using SCTASK \"Enhanced\" View.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 371,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 372,
+      "parent": 371,
+      "type": "Text",
+      "name": "For instructions on setting View see KB0031579.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 373,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 374,
+      "parent": 373,
+      "type": "Group",
+      "name": "",
+      "automation_id": "status.sc_task.request_item.watch_list",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 375,
+      "parent": 373,
+      "type": "Text",
+      "name": "Watch list",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 376,
+      "parent": 373,
+      "type": "Button",
+      "name": "Interested users",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 377,
+      "parent": 75,
+      "type": "Text",
+      "name": "Unlock Watch list",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 378,
+      "parent": 75,
+      "type": "Button",
+      "name": "Unlock Watch list",
+      "automation_id": "sc_task.request_item.watch_list_unlock",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 379,
+      "parent": 75,
+      "type": "Button",
+      "name": "Add me to Watch list",
+      "automation_id": "add_me_locked.sc_task.request_item.watch_list",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 380,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "sc_task.request_item.watch_list_nonedit",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 381,
+      "parent": 75,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 382,
+      "parent": 381,
+      "type": "Group",
+      "name": "",
+      "automation_id": "single-input-journal-entry",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 383,
+      "parent": 382,
+      "type": "Text",
+      "name": "Work notes",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 384,
+      "parent": 382,
+      "type": "ComboBox",
+      "name": "Work notes",
+      "automation_id": "activity-stream-textarea",
+      "labelled_by": "",
+      "value": "Work notes",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 385,
+      "parent": 381,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 386,
+      "parent": 381,
+      "type": "Button",
+      "name": "Post",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 387,
+      "parent": 381,
+      "type": "Text",
+      "name": "Activities: 2",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 388,
+      "parent": 381,
+      "type": "Button",
+      "name": "Filter Activity",
+      "automation_id": "activity_field_filter_button",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 389,
+      "parent": 388,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 390,
+      "parent": 388,
+      "type": "Text",
+      "name": "Filter Activity",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 391,
+      "parent": 381,
+      "type": "List",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 392,
+      "parent": 391,
+      "type": "ListItem",
+      "name": "SystemEmail sent•2026-12-08 06:12:13Email sentSubject:Task assigned to INTL-FINANCE-SERVICE MGMT-SINGAPORE : SCTASK9633345From:Service CentralTo:wenbin.1.wu@global.lmco.com, yuk.qian.lam@global.lmco.com, keilen.lim@global.lmco.com, li.en.low@global.lmco.com, account.payable.sg_intl.gr-eo@global.lmco.comShow email details",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 393,
+      "parent": 392,
+      "type": "Text",
+      "name": "System",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 394,
+      "parent": 392,
+      "type": "Text",
+      "name": "Email sent",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 395,
+      "parent": 392,
+      "type": "Text",
+      "name": "•",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 396,
+      "parent": 392,
+      "type": "Text",
+      "name": "2026-12-08 06:12:13",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 397,
+      "parent": 392,
+      "type": "List",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 398,
+      "parent": 397,
+      "type": "ListItem",
+      "name": "Email sent",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 399,
+      "parent": 398,
+      "type": "Text",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 400,
+      "parent": 397,
+      "type": "ListItem",
+      "name": "Subject:Task assigned to INTL-FINANCE-SERVICE MGMT-SINGAPORE : SCTASK9633345",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 401,
+      "parent": 397,
+      "type": "ListItem",
+      "name": "From:Service Central",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 402,
+      "parent": 397,
+      "type": "ListItem",
+      "name": "To:wenbin.1.wu@global.lmco.com, yuk.qian.lam@global.lmco.com, keilen.lim@global.lmco.com, li.en.low@global.lmco.com, account.payable.sg_intl.gr-eo@global.lmco.com",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 403,
+      "parent": 397,
+      "type": "ListItem",
+      "name": "Show email details",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 404,
+      "parent": 403,
+      "type": "Hyperlink",
+      "name": "Show email details",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 405,
+      "parent": 391,
+      "type": "ListItem",
+      "name": "SystemField changes•2026-12-08 06:11:54Assignment groupINTL-FINANCE-SERVICE MGMT-SINGAPOREDescriptionPlease review this Payment Request. If you approve, click Close Complete.Short descriptionSingapore Payment Request Finance ReviewStateOpen",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 406,
+      "parent": 405,
+      "type": "Text",
+      "name": "System",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 407,
+      "parent": 405,
+      "type": "Text",
+      "name": "Field changes",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 408,
+      "parent": 405,
+      "type": "Text",
+      "name": "•",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 409,
+      "parent": 405,
+      "type": "Text",
+      "name": "2026-12-08 06:11:54",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 410,
+      "parent": 405,
+      "type": "List",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 411,
+      "parent": 410,
+      "type": "ListItem",
+      "name": "Assignment groupINTL-FINANCE-SERVICE MGMT-SINGAPORE",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 412,
+      "parent": 410,
+      "type": "ListItem",
+      "name": "DescriptionPlease review this Payment Request. If you approve, click Close Complete.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 413,
+      "parent": 410,
+      "type": "ListItem",
+      "name": "Short descriptionSingapore Payment Request Finance Review",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 414,
+      "parent": 410,
+      "type": "ListItem",
+      "name": "StateOpen",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 415,
+      "parent": 50,
+      "type": "Button",
+      "name": "Update Task",
+      "automation_id": "sysverb_update_bottom",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 416,
+      "parent": 50,
+      "type": "Button",
+      "name": "Complete Task",
+      "automation_id": "close_sc_task_bottom",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 417,
+      "parent": 50,
+      "type": "Button",
+      "name": "Cancel/Reject Task",
+      "automation_id": "cancel_sc_task_bottom",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 418,
+      "parent": 50,
+      "type": "Button",
+      "name": "Skip Task",
+      "automation_id": "skip_sc_task_bottom",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 419,
+      "parent": 50,
+      "type": "Button",
+      "name": "Load Related Lists",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 420,
+      "parent": 50,
+      "type": "Group",
+      "name": "",
+      "automation_id": "page_timing_div",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 421,
+      "parent": 420,
+      "type": "Button",
+      "name": "Response Time",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 422,
+      "parent": 50,
+      "type": "Group",
+      "name": "",
+      "automation_id": "template-bar-aria-live",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 423,
+      "parent": 422,
+      "type": "Text",
+      "name": "Removed Template bar landmark from bottom of form.",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 424,
+      "parent": 50,
+      "type": "StatusBar",
+      "name": "",
+      "automation_id": "ac.status",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 425,
+      "parent": 424,
+      "type": "Text",
+      "name": "0 suggestions. Please use the up and down arrow keys to select a value",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 426,
+      "parent": 50,
+      "type": "Group",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 427,
+      "parent": 4,
+      "type": "Text",
+      "name": " ",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 428,
+      "parent": 4,
+      "type": "ToolBar",
+      "name": "",
+      "automation_id": "",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    },
+    {
+      "id": 429,
+      "parent": 1,
+      "type": "Group",
+      "name": "",
+      "automation_id": "gtd-base-container",
+      "labelled_by": "",
+      "value": "",
+      "grid": null,
+      "position": null
+    }
+  ],
+  "note": "Unverified source data; not an SAP upload file."
+}
