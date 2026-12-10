@@ -1,0 +1,36 @@
+{
+  "version": "0.3",
+  "captures": [
+    {
+      "version": "0.3",
+      "mode": "discover",
+      "timestamp": "2026-12-10T15:09:25+08:00",
+      "status": "DISCOVERED",
+      "invoke_attempted": false,
+      "navigation_verified": false,
+      "nodes": 620,
+      "grids": 4,
+      "unique_visible_task_links": 3,
+      "ambiguous_task_references": 0,
+      "dashboard_verified": true
+    },
+    {
+      "version": "0.3",
+      "mode": "navigate",
+      "timestamp": "2026-12-10T15:09:47+08:00",
+      "status": "NAVIGATION_VERIFIED",
+      "invoke_attempted": true,
+      "navigation_verified": true,
+      "nodes": 619,
+      "grids": 4,
+      "unique_visible_task_links": 3,
+      "ambiguous_task_references": 0,
+      "dashboard_verified": true,
+      "invoke_returned_error": false,
+      "form_nodes": 557,
+      "form_label_count": 5,
+      "task_number_match": true,
+      "form_wait_attempts": 2
+    }
+  ]
+}
